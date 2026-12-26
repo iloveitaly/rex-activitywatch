@@ -22,15 +22,12 @@ Runs as a single persistent `rex do --all` Lua client over Rex's RPC stream—no
 ```lua
 amber.setup({
   plugins = {
-    {
-      "iloveitaly/rex-activitywatch",
-      path = data_dir .. "/rex/plugins/iloveitaly/rex-activitywatch",
-    },
+    { "iloveitaly/rex-activitywatch" },
   },
 })
 ```
 
-Reload Rex (`rex config reload`). This registers three command-palette actions:
+Reload Rex (`rex config reload`) and install (`amber install`). This registers three command-palette actions:
 
 - `activitywatch_snapshot` — run a one-shot dry-run snapshot of focus + agent spaces (sends nothing)
 - `activitywatch_status` — inspect LaunchAgent status, PID, and recent stderr log
